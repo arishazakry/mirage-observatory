@@ -1,0 +1,70 @@
+band,freq_hz,callsign,service,status,distance_km,source,rebroadcasts,city,school,format
+FM,88300000,WCBN,FM,,4.2,MIRAGE_Radio_Stations - Ann Arbor,,"Ann Arbor, MI",University of Michigan - Ann Arbor,College
+FM,88700000,CIMX,FM,,62.6,MIRAGE_Radio_Stations - Ann Arbor,,"Windsor, ON",,Alternative
+FM,89100000,WEMU,FM,,9.3,MIRAGE_Radio_Stations - Ann Arbor,,"Ypsilanti, MI",Eastern Michigan University,Public Radio
+FM,89700000,WTAC,FM,,52.8,MIRAGE_Radio_Stations - Ann Arbor,,"Burton, MI",,Christian Contemporary
+FM,89900000,CBE,FM,,66.1,MIRAGE_Radio_Stations - Ann Arbor,,"Windsor, ON",,Public Radio
+FM,90500000,WKAR,FM,,72.9,MIRAGE_Radio_Stations - Ann Arbor,,"East Lansing, MI",Michigan State University,Classical
+FM,90900000,WRCJ,FM,,50.4,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Classical
+FM,91300000,WGTE,FM,,73.1,MIRAGE_Radio_Stations - Ann Arbor,,"Toledo, OH",,Public Radio
+FM,91700000,WUOM,FM,,20.6,MIRAGE_Radio_Stations - Ann Arbor,,"Ann Arbor, MI",University of Michigan,Public Radio
+FM,92300000,WMXD,FM,,57.5,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Urban Contemporary
+FM,92700000,W224ED,FX,,24.1,MIRAGE_Radio_Stations - Ann Arbor,WAAM-AM,"Ann Arbor, MI",,News/Talk
+FM,93100000,WUFL,FM,,49.4,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Religious
+FM,93500000,WHMI,FM,,46.2,MIRAGE_Radio_Stations - Ann Arbor,,"Howell, MI",,Classic Hits
+FM,93900000,CIDR,FM,,62.6,MIRAGE_Radio_Stations - Ann Arbor,,"Windsor, ON",,Top-40
+FM,94100000,WWDK,FM,,77.2,MIRAGE_Radio_Stations - Ann Arbor,,"Jackson, MI",,Classic Country
+FM,94700000,WCSX,FM,,51.3,MIRAGE_Radio_Stations - Ann Arbor,,"Birmingham, MI",,Classic Rock
+FM,95500000,WKQI,FM,,49.4,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Top-40
+FM,95900000,CJWF,FM,,62.6,MIRAGE_Radio_Stations - Ann Arbor,,"Windsor, ON",,Country
+FM,96300000,WDVD,FM,,51.3,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Hot AC
+FM,97100000,WXYT,FM,,49.6,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Sports
+FM,97500000,CBEW,FM,,66.1,MIRAGE_Radio_Stations - Ann Arbor,,"Windsor, ON",,Public Radio
+FM,97500000,WJIM,FM,,76.6,MIRAGE_Radio_Stations - Ann Arbor,,"Lansing, MI",,Top-40
+FM,97900000,WJLB,FM,,53.6,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Hip-Hop
+FM,98700000,WDZH,FM,,50.2,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Alternative
+FM,99500000,WYCD,FM,,51.3,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Country
+FM,100300000,WNIC,FM,,50.2,MIRAGE_Radio_Stations - Ann Arbor,,"Dearborn, MI",,Holiday (Adult Contemporary)
+FM,101100000,WRIF,FM,,45.7,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Rock
+FM,101500000,WRVF,FM,,71.6,MIRAGE_Radio_Stations - Ann Arbor,,"Toledo, OH",,Holiday (Adult Contemporary)
+FM,101900000,WDET,FM,,56.2,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",Wayne State University,Public Radio
+FM,102300000,W272DG,FX,,8.5,MIRAGE_Radio_Stations - Ann Arbor,WTAC,"Pittsfield Township, MI",,Christian Contemporary
+FM,102700000,WDKL,FM,,49.4,MIRAGE_Radio_Stations - Ann Arbor,,"Mount Clemens, MI",,Christian Contemporary
+FM,102900000,WWWW,FM,,9.7,MIRAGE_Radio_Stations - Ann Arbor,,"Ann Arbor, MI",,Country
+FM,103500000,WMUZ,FM,,42.3,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Christian Contemporary
+FM,104300000,WOMC,FM,,55.7,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Classic Hits
+FM,104700000,WIOT,FM,,71.6,MIRAGE_Radio_Stations - Ann Arbor,,"Toledo, OH",,Rock
+FM,105100000,WMGC,FM,,51.3,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Classic Hip-Hop
+FM,105900000,WDMK,FM,,49.2,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Urban Contemporary
+FM,106100000,WJXQ,FM,,73.7,MIRAGE_Radio_Stations - Ann Arbor,,"Charlotte, MI",,Rock
+FM,106700000,WLLZ,FM,,56.2,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Classic Rock
+FM,107100000,WQKL,FM,,0.5,MIRAGE_Radio_Stations - Ann Arbor,,"Ann Arbor, MI",,Adult Album Alternative
+FM,107500000,WGPR,FM,,56.2,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Hip-Hop
+FM,107900000,W300CO,FX,,9.7,MIRAGE_Radio_Stations - Ann Arbor,WJKN,"Dexter, MI",Spring Arbor University,Christian Contemporary
+AM,560000,WRDT,AM,,49.7,MIRAGE_Radio_Stations - Ann Arbor,,"Monroe, MI",,Religious
+AM,630000,CFCO,AM,,120.1,MIRAGE_Radio_Stations - Ann Arbor,,"Chatham, ON",,Country
+AM,680000,WNZK,AM,,38.9,MIRAGE_Radio_Stations - Ann Arbor,,"Dearborn Heights, MI",,Multinational
+AM,740000,CFZM,AM,,350.4,MIRAGE_Radio_Stations - Ann Arbor,,"Toronto, ON",,Oldies
+AM,760000,WJR,AM,,44.7,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,News/Talk
+AM,800000,CKLW,AM,,65.3,MIRAGE_Radio_Stations - Ann Arbor,,"Windsor, ON",,News/Talk
+AM,860000,CJBC,AM,,350.4,MIRAGE_Radio_Stations - Ann Arbor,,"Toronto, ON",,Public Radio
+AM,870000,WKAR,AM,,77.1,MIRAGE_Radio_Stations - Ann Arbor,,"East Lansing, MI",Michigan State University,Public Radio
+AM,910000,WFDF,AM,,36.7,MIRAGE_Radio_Stations - Ann Arbor,,"Farmington Hills, MI",,Talk
+AM,950000,WWJ,AM,,50.1,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,News
+AM,970000,WKHM,AM,,57.5,MIRAGE_Radio_Stations - Ann Arbor,,"Jackson, MI",,News/Talk
+AM,990000,WDEO,AM,,10.5,MIRAGE_Radio_Stations - Ann Arbor,,"Ypsilanti, MI",,Religious
+AM,1030000,WKEG,AM,,77.2,MIRAGE_Radio_Stations - Ann Arbor,,"Sterling Heights, MI",,Religious
+AM,1050000,WTKA,AM,,15.6,MIRAGE_Radio_Stations - Ann Arbor,,"Ann Arbor, MI",,Sports
+AM,1090000,WCAR,AM,,31.5,MIRAGE_Radio_Stations - Ann Arbor,,"Livonia, MI",,Spanish
+AM,1130000,WDFN,AM,,48.1,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,News
+AM,1160000,WCXI,AM,,33.3,MIRAGE_Radio_Stations - Ann Arbor,,"Fenton, MI",,Classic Hits
+AM,1200000,WMUZ,AM,,35.9,MIRAGE_Radio_Stations - Ann Arbor,,"Taylor, MI",,Religious
+AM,1270000,WXYT,AM,,42.5,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Sports
+AM,1290000,WLBY,AM,,8.7,MIRAGE_Radio_Stations - Ann Arbor,,"Saline, MI",,Talk
+AM,1310000,WDTW,AM,,39.9,MIRAGE_Radio_Stations - Ann Arbor,,"Dearborn, MI",,Regional Mexican
+AM,1370000,WSPD,AM,,76.8,MIRAGE_Radio_Stations - Ann Arbor,,"Toledo, OH",,News/Talk
+AM,1400000,WDTK,AM,,53.6,MIRAGE_Radio_Stations - Ann Arbor,,"Detroit, MI",,Talk
+AM,1440000,WMKM,AM,,31.1,MIRAGE_Radio_Stations - Ann Arbor,,"Inkster, MI",,Gospel Music
+AM,1480000,WSDS,AM,,10.0,MIRAGE_Radio_Stations - Ann Arbor,,"Salem Township, MI",,Spanish
+AM,1490000,WABJ,AM,,47.3,MIRAGE_Radio_Stations - Ann Arbor,,"Adrian, MI",,News/Talk
+AM,1600000,WAAM,AM,,10.1,MIRAGE_Radio_Stations - Ann Arbor,,"Ann Arbor, MI",,News/Talk
