@@ -1,0 +1,10 @@
+redsea
+tmux
+rtl-sdr
+sox
+subprocess
+numpy>=1.24 
+scipy>=1.10
+pyrtlsdr
+matplotlib   # only for tools/plot_run.py
+pytest       # only for tests
