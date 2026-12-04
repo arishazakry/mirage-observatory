@@ -4,8 +4,7 @@ Import this from the main pipeline:
 
     import mirage_scan
 
-    stations = mirage_scan.fetch_station_list(42.2808, -83.7430, radius_km=120,
-                                              save_to="stations.csv")
+    stations = mirage_scan.load_station_list("stations.csv")   # your list for this area
     result = mirage_scan.run_scan(stations=stations, location="Ann Arbor lab window",
                                   antenna="V3 dipole")
     for ch in result.recording_list:
@@ -29,9 +28,10 @@ import numpy as np
 from scanlib import catalog, probe, stations as stationlib, sweep
 from scanlib.bandplan import get_plan
 from scanlib.config import ScanConfig
+from scanlib.stations import StationListError
 from scanlib.sweep import Spectrum
 
-__all__ = ["ScanConfig", "ScanResult", "fetch_station_list", "load_station_list",
+__all__ = ["ScanConfig", "ScanResult", "StationListError", "load_station_list",
            "open_sdr", "run_scan"]
 
 logger = logging.getLogger("mirage_scan")
@@ -56,23 +56,15 @@ class ScanResult:
                 if (band is None or r["band"] == band) and (status is None or r["status"] == status)]
 
 
-# --------------------------------------------------------------------------- station lists
-
-def fetch_station_list(lat: float, lon: float, radius_km: float = 120,
-                       bands=("FM", "AM"), save_to: str | None = None) -> list[dict]:
-    """Licensed US stations within `radius_km` of a point, from the FCC (needs internet)."""
-    rows = []
-    for band in bands:
-        got = stationlib.fetch_fcc(band.upper(), lat, lon, radius_km)
-        logger.info("FCC: %d licensed %s stations within %g km", len(got), band, radius_km)
-        rows += got
-    if save_to:
-        stationlib.save_csv(rows, save_to)
-    return rows
-
+# --------------------------------------------------------------------------- station list
 
 def load_station_list(path: str) -> list[dict]:
-    """Load a station CSV (from fetch_station_list(save_to=...) or hand-made)."""
+    """Load and check the station CSV for the receiver's area.
+
+    Required columns: band (FM/AM), freq_hz. Optional: callsign, service, status,
+    distance_km, source. Raises StationListError with the file and line number if
+    a column is missing or a value is unusable.
+    """
     return stationlib.load_csv(path)
 
 
@@ -104,7 +96,8 @@ def run_scan(stations: list[dict] | str | None = None,
              fast: bool = False) -> ScanResult:
     """Find stations worth recording.
 
-    stations  list of station dicts, a CSV path, or None (sweep only)
+    stations  path to the station CSV, a list already loaded with
+              load_station_list(), or None (sweep only, no callsigns)
     method    "list"  - probe only listed stations (method 1)
               "sweep" - sweep the band and probe what is found (method 2)
               "both"  - union of the two (default)

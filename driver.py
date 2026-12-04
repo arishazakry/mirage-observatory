@@ -49,20 +49,12 @@ def test_rtl_sdr():
 # =================================================================="""
 
 
-
-
 logging.basicConfig(level=logging.INFO)   # scan progress goes to the "mirage_scan" logger
 
-# 1. Reference list: licensed stations within 120 km of central Ann Arbor (needs internet).
-#    Save it once and reuse the CSV for later runs.
-stations = mirage_scan.fetch_station_list(42.2808, -83.7430, radius_km=120, save_to="stations.csv")
-# stations = mirage_scan.load_station_list("stations.csv")
+stations = mirage_scan.load_station_list("stations/stations.ann_arbor.csv")  
+result = mirage_scan.run_scan(stations=stations, location="Ann Arbor lab window",
+                                  antenna="V3 dipole")
 
-# 2. Scan (both methods, both bands)
-result = mirage_scan.run_scan(stations=stations,
-                              location="Ann Arbor, 3rd floor window",
-                              antenna="V3 dipole, 75 cm elements")
-
-print(f"Scan complete. Found {len(result.found)} stations worth recording.")
+print(f"Scan complete. Found {len(result)} stations worth recording.")
 
 

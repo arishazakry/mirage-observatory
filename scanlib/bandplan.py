@@ -20,7 +20,12 @@ class BandPlan:
                            # AM: noise bandwidth used to normalise carrier CNR
     direct_sampling: int   # 0 = quadrature (tuner), 2 = Q-branch direct sampling (V3, <24 MHz)
 
+    
     def channels(self) -> np.ndarray:
+        """Return the channel centres as a 1D array of Hz.
+
+        Used for the sweep and for the station list. The RTL-SDR V3 can only tune to these centres.
+        """
         n = int(round((self.last_hz - self.first_hz) / self.spacing_hz)) + 1
         return self.first_hz + self.spacing_hz * np.arange(n)
 
@@ -40,13 +45,18 @@ REGIONS: dict[str, dict[str, BandPlan]] = {
         "FM": BandPlan("FM", 87.9e6, 107.9e6, 200e3, 120e3, 0),
         "AM": BandPlan("AM", 530e3, 1700e3, 10e3, 9e3, 2),
     },
+    # japan is different than most of Asia and rest of the world, with FM starting at 76 MHz and AM on 9 kHz spacing.
+    "japan": {
+        "FM": BandPlan("FM", 76.0e6, 95.0e6, 100e3, 80e3, 0),
+        "AM": BandPlan("AM", 531e3, 1602e3, 9e3, 8e3, 2),
+    },
+    "brazil": {
+        "FM": BandPlan("FM", 76.0e6, 107.9e6, 200e3, 120e3, 0),
+        "AM": BandPlan("AM", 530e3, 1700e3, 10e3, 9e3, 2),
+    },
     # Most of Europe, Africa, Middle East, Asia-Pacific (incl. Malaysia).
     "intl": {
         "FM": BandPlan("FM", 87.5e6, 108.0e6, 100e3, 80e3, 0),
-        "AM": BandPlan("AM", 531e3, 1602e3, 9e3, 8e3, 2),
-    },
-    "japan": {
-        "FM": BandPlan("FM", 76.0e6, 95.0e6, 100e3, 80e3, 0),
         "AM": BandPlan("AM", 531e3, 1602e3, 9e3, 8e3, 2),
     },
 }
